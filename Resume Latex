@@ -1,0 +1,434 @@
+\documentclass[letterpaper,11pt]{article}
+
+%-------------------------
+% Resume in Latex
+
+\title{Guru Resume}
+\author{guruprasad1994 }
+\date{January 2021}
+%------------------------
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{fontawesome}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{same}
+
+\raggedbottom
+%\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Large \scshape Guru Prasad Kumar} \\ \vspace{1pt}
+    \small \faMobile \space +1 214-680-2977 $|$ \href{mailto:guruprasad1994@outlook.com}{{\faEnvelope \space guruprasad1994@outlook.com}} $|$ 
+    \href{https://www.linkedin.com/in/kgpc1}{{\faLinkedinSquare \space www.linkedin.com/in/kgpc1/}} $|$
+    \href{https://kguruprasad94.github.io/my_Portfolio/}{{\faGlobe \space kguruprasad94.github.io}} 
+%    \href{https://kguruprasad94.github.io/my_Portfolio/}{{\faGlobe \space kguruprasad94.github.io/my_Portfolio}} $|$ 
+
+\end{center}
+
+\section{Professional Summary}
+
+\begin{itemize}[leftmargin=0.0in, label={}]
+    \small   
+    \item \textbf{Senior Data Analyst} with 6+ years of experience transforming complex data into strategic insights that drive business growth and operational efficiency. Proficient in SQL, Python, and Tableau with proven success in building scalable ETL pipelines, developing self-serve tools and reports to drive cross-functional and executive decisions.
+
+\end{itemize}
+
+%and GenAI; experienced in VP+ presentations.
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.0in, label={}]
+    \small
+    {\item
+    {
+     \textbf{Coding \& Tools}{: SQL, Python, Tableau, Databricks, Snowflake, AWS, GitHub, Jupyter Notebook, PowerBI, Excel} \\
+\textbf{Machine Learning}{: Regression, Anomaly Detection, NLP, Large Language Models (LLMs), Random Forest, XGBoost} 
+%\\
+%\textbf{AI/GenAI Tools}{: LangChain, Hugging Face Transformers, Google Gemini API, FAISS, Streamlit}
+
+%\textbf{Project Management \& Tools}{: Agile, Rally, Scrum, Jira, Confluence, PI Planning}
+%     \\
+     %, Data mining, Data visualization, Predictive Analytics, Business Intelligence, Data Modelling, Supply Chain Optimization, UCI (Coursera)
+%     \textbf{Certifications}{: Recommender System and Deep Learning - Udemy, A/B testing (Udacity), Fine Tuning Large Language Models (Coursera), Gen AI with LLM (Coursera), Building Chatbots with Langchain (Coursera) }
+    }
+    }
+    
+ \end{itemize}
+ 
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+\resumeSubheading
+      {Capital One}{McLean, VA, USA}  
+      {Senior Data Analyst - Fraud Operations (Modeling, Fraud detection, Process improvements)}{Jan 2024 -- Present}
+%        \vspace{-1em} % Adjust this value to control the whitespace
+  \resumeItemListStart
+
+\resumeItem{\textbf{Enhanced a machine learning model} to forecast first-party fraud risk using \textbf{Python (NumPy, Pandas)}, optimizing Funds Availability decisions and reducing check return losses, \textbf{achieving \$330K in annual savings}.}
+
+\resumeItem{\textbf{Built an ML-based anomaly detection dashboard} to flag spikes in digital account openings, enabling earlier fraud detection and mitigating up to \textbf{\$4M} in potential losses annually}
+
+\resumeItem{\textbf{Analyzed high-volume transaction data} using SQL to uncover fraud patterns; partnered with product and engineering to deploy 5+ scalable detection workflows, \textbf{preventing \$500K+ in losses}.}
+
+\resumeItem{\textbf{Streamlined and automated 10+ Tableau dashboards}, turning complex data into visual insights; improved refresh speed by \textbf{70\%} and cut data size by \textbf{40\%}, enabling faster executive decision-making.}
+
+%\resumeItem{\textbf{Partnered with stakeholders to identify and automate manual reporting workflows}, delivering sustainable \textbf{process improvements} and saving \textbf{1,000+ hours annually}.}
+         
+      \resumeItemListEnd
+
+       \vspace{-1em} % Adjust this value to control the whitespace
+
+\resumeSubheading
+  {}{} % Leaving the company and location fields empty to avoid repetition
+  {Senior Data Analyst - Data Governance (Risk Analytics, Data Privacy, Compliance monitoring)}{Sep 2021 -- Dec 2023}
+
+ %     \vspace{-1em} % Adjust this value to control the whitespace
+      \resumeItemListStart
+
+\resumeItem{\textbf{Spearheaded development of a (SSOT) self-service risk monitoring platform} for 15+ compliance KPIs, enabling 500+ users to take data driven actions. Contributed to “Strong” audit rating for 2 consecutive years.}
+
+\resumeItem{\textbf{Built and maintained 20+ robust ETL pipelines} using SQL and Python (Spark), integrating data from multiple sources to ensure high-quality, audit-ready reporting with \textbf{96\%+ pipeline uptime}.}
+
+%\resumeItem{\textbf{Mentored 4+ junior analysts} through code reviews, KT sessions and hands-on support in SQL, Python and dashboard development, helping them build technical confidence and deliver high quality results independently.}
+
+\resumeItem{\textbf{Led enterprise-wide strategy to rationalize 10,000+ datasets} across 20+ teams, strengthening data governance and analytics readiness. \textbf{Cut legacy storage by 30\%}.}
+     
+      \resumeItemListEnd
+
+
+%\resumeSubheading
+%      {Lincare Inc}{Florida, TX, USA}
+%      {Data Analyst - Supply chain and Procurement (Quantitative Analysis, Strategy building, Operations)}{July 2021 -- Sep 2021}
+%      \resumeItemListStart
+%      \resumeItem{Developed regression model using Python to predict the delivery cost of medical equipment. Leveraged warehouse locations and customer data to plan and optimize delivery routes }
+%        \resumeItem{Analyzed data for \textbf{900+} locations and identified KPI's to classify by site performance resulting in mitigating risk of \textbf{\$8M}}
+%        \resumeItem{Extracted OPEX data using SQL (MS-Access) and successfully identified spend outliers using Tableau. Highlighted \textbf{\$2.6M} savings opportunity to cross functional teams}
+%      \resumeItemListEnd
+
+%    \resumeSubheading
+%      {UCB Inc }{Atlanta, GA, USA}
+%      {Data Analyst Intern (Python, Tableau, SQL, Problem Solving, Analytical thinking)}{June 2020 -- Aug 2020}
+%      \resumeItemListStart
+%        \resumeItem{Applied segmentation techniques and developed a statistical model in Python to help optimize the Pharma call planning process and achieved more than \textbf{\$2M} in cost savings}
+%        \resumeItem{Developed insightful Tableau dashboards and reports by analyzing Medicare data and geographic data; provided data driven recommendations to the management team on effective marketing strategies}
+%        \resumeItem{Queried the database using SQL and created a data dictionary repository in excel which increased data quality standards and helped achieve \textbf{100\%} data transparency within the organization}
+
+%        \resumeItem{Created a data dictionary repository by standardizing fields in data warehouse which improved workflow efficiency by \textbf{15\%} }
+
+%      \resumeItemListEnd
+%      \vspace{-1em}
+    \resumeSubheading
+      {Cognizant Technology Solutions}{Chennai, TN, India}
+      {Data Analyst (SQL, Excel, Python, Tableau, Project Management)}{Dec 2016 -- June 2019}
+      \resumeItemListStart
+
+         \resumeItem{Led a team of \textbf{4} to implement new product build requirements, feature enhancements with \textbf{100\%} acceptance rate for over \textbf{10 months} and consistently met strict deadlines}        
+
+        \resumeItem{Resolved \textbf{150+} critical defects in a timely manner by collecting and investigating policy back end data using SQL which helped eliminate incalculable financial risks and liability for the client}
+    
+%------------------------------------ 
+      \resumeItemListEnd
+     
+%    \resumeSubheading
+%      {Hindustan Aeronautics Limited}{Bangalore, KA, India}
+%      {Analyst Intern (MS Excel – Pivot tables, Macros, Vlookup) }{January 2016 -- March 2016}
+%      \resumeItemListStart
+%        \resumeItem{Applied prescriptive analytics to calculate metrics like lead time, reorder point to aid in inventory resource management }\resumeItem{Tracked the movement of shipments from warehouse to the testing rigs to assist engineers in the testing process}
+%        \resumeItem{Measured the performance of atomizers used in Indian Defense Airplanes by analyzing the test data collected from testing rigs using pivot tables and pareto charts and enabled to increase the efficiency of the atomizer by \textbf{3\%}}
+%        \resumeItem{Prepared a detailed report by outlining the research findings and recommended the right nozzle design to improve the performance of the nozzle}
+%        \resumeItem{Applied prescriptive analytics to calculate metrics like lead time, reorder point to aid in inventory resource management }
+%        \resumeItem{Collaborated cross functionally with finance, operations and logistics team and coordinated available resources efficiently} 
+%      \resumeItemListEnd
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+  \resumeSubHeadingListEnd
+
+ 
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+
+%    \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/H1-B-Applications-Dashboard}{H-1B Applications Dashboard using Power BI \faExternalLink}} $|$ \emph{Visualisation, DAX}}{}
+%          \resumeItemListStart
+%            \resumeItem{Created a PowerBI dashboard highlighting top employers with H-1B workers along with approval rates and H-1B workers by industry in US by analyzing past 3 years data (2017 - 2019)}
+%         \resumeItemListEnd
+%---------------------------------------
+
+%\resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Predicting-last-mile-delivery-cost-and-warehouse-optimisation/tree/main}{Predicting last mile delivery cost using Python  \faExternalLink}} $|$ \emph{Pandas, NumPy, scikit-learn, Geopy}}{}
+%          \resumeItemListStart
+%            \resumeItem{Built a regression model to understand how different factors like seasonality, order size and customer proximity to warehouses affect last-mile delivery cost. Provided data driven recommendations to optimize the warehouse fulfillment process}
+%          \resumeItemListEnd
+
+%      \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Classification-of-Airline-Customer-Satisfaction-using-K-NN-SVM-Decision-Tree}{Predicting the Airline customer satisfaction using Python  \faExternalLink}} $|$ \emph{Scikit learn, keras, tensorflow}}{}
+%         \resumeItemListStart
+%            \resumeItem{Predicted the airline customer satisfaction using various supervised and unsupervised machine learning classification models such as Decision Trees, SVM, KNN, logistic regression with {90\%} accuracy}
+%            \resumeItem{Used cross validation techniques to find the best hyper parameters for the model after feature engineering and evaluated different models using metrics like accuracy and confusion matrix to find the best predictor}
+%          \resumeItemListEnd
+
+%\resumeProjectHeading
+    %{\textbf{\href{https://github.com/KGuruPrasad94/AI_Agents_LangGraph/tree/main}{Building Controllable AI Agents with LangGraph\faExternalLink}} $\vert$ \emph{Agentic Search, LangGraph, Persistence and State management}}{}
+%    \resumeItemListStart
+
+% \resumeItem{Designed and implemented AI agents using LangGraph, leveraging flow-based architecture, multi-step reasoning, and enhanced state management to support tasks such as essay writing and dynamic query resolution.
+%	}
+ 
+%    \resumeItemListEnd
+
+%        \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/New-York-Air-Bnb-Rentals---Short-Term-Profitability-Analysis}{New York AirBnB Rentals - Short Term Profitability Analysis  \faExternalLink}} $|$ \emph{Time series, Prophet}}{}
+%         \resumeItemListStart
+%            \resumeItem{Analyzed Airbnb rental data to determine best investment zip codes for clients. Utilized Prophet time series algorithm to forecast future house prices, assess break-even points, profitability across diverse zip codes and deliver strategic recommendations}
+%        \resumeItemListEnd
+
+\resumeProjectHeading
+    {\textbf{\href{https://github.com/KGuruPrasad94/Fine-Tuning-FLAN-T5-with-PPO-and-PEFT-for-Less-Toxic-Dialogue-Summarization}{Fine Tuning FLAN T5 with PEFT and PPO \faExternalLink}} $\vert$ \emph{LORA, Prompt engineering, Reinforcement Learning}}{}
+    \resumeItemListStart
+        \resumeItem{Developed and fine-tuned FLAN-T5 model for dialogue summarization, leveraging advanced techniques like Prompt Engineering, PEFT, and PPO to enhance model performance and reduce toxicity in generated content.}
+    \resumeItemListEnd
+
+\resumeProjectHeading
+          {\textbf{\href{https://github.com/KGuruPrasad94/Emotion_Classification_NLP/tree/main}{Sentiment Analysis of Twitter messages (LSTM vs BERT) \faExternalLink}} $|$ \emph{Transformers, Pytorch, Spacy, Hugging Face}}{}
+          \resumeItemListStart
+           \resumeItem{Built and compared \textbf{LSTM} and \textbf{BERT} models for emotion classification on Twitter data. Preprocessed text using tokenization, lemmatization, and vectorization. Evaluated performance using Recall, F1-score, and confusion matrix.}
+          \resumeItemListEnd
+
+%        \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Youtube_Video_Summarizer}{YouTube Video Summarizer App \faExternalLink}} $|$ \emph{Streamlit, Google Gemini, NLP}}{}
+%         \resumeItemListStart
+%            \resumeItem{\textbf{Developed an AI-powered summarization app} that extracts transcripts from YouTube videos and converts them into concise recipe steps using the \textbf{Google Gemini API}. Designed for cooking tutorial content and deployed via Streamlit.}
+%        \resumeItemListEnd
+
+%\resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Youtube_Video_Summarizer}{Book Research Tool using Retrieval-Augmented Generation (RAG) \faExternalLink}} $|$ \emph{Streamlit, Langchain, OpenAI, NLP}}{}
+%         \resumeItemListStart
+%            \resumeItem{\textbf{Built a conversational RAG application} that allows users to query academic texts for specific information. Used \textbf{LangChain, GPT-3}, and \textbf{FAISS} to retrieve and generate precise, context-aware answers through a user-friendly interface.}
+%        \resumeItemListEnd
+        
+       
+
+%\resumeProjectHeading
+%    {\textbf{\href{https://github.com/KGuruPrasad94/Fine-Tuning-FLAN-T5-with-PPO-and-PEFT-for-Less-Toxic-Dialogue-Summarization}{Fine Tuning FLAN T5 with PEFT and PPO \faExternalLink}} $\vert$ \emph{LORA, Prompt engineering, Reinforcement Learning}}{}
+%    \resumeItemListStart
+%        \resumeItem{Developed and fine-tuned FLAN-T5 model for dialogue summarization, leveraging advanced techniques like Prompt Engineering, PEFT, and PPO to enhance model performance and reduce toxicity in generated content.}
+%    \resumeItemListEnd
+
+%   \resumeProjectHeading
+%    {\textbf{\href{https://github.com/KGuruPrasad94/AI_Agents_LangGraph/tree/main}{Building Research Agents with Agentic RAG using LlamaIndex\faExternalLink}} $\vert$ \emph{Agentic RAG, Tool calling, Router Agent}}{}
+%    \resumeItemListStart
+%        \resumeItem{Engineered intelligent research agents using Agentic RAG, implementing multi-step reasoning, tool calling, and multi-document analysis to enable complex query handling and advanced document summarization.}
+%    \resumeItemListEnd
+
+ 
+%            \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Visualiastion-of-OKC-Thunders-NBA-2019-20-Season-using-matplotlib-seaborn}{Visualization of 2019/20 NBA Season – OKC Thunders using Python  \faExternalLink}} $|$ \emph{Pandas, NumPy, Matplotlib, Seaborn}}{}
+%          \resumeItemListStart
+%            \resumeItem{Identified key strengths and weakness of the Thunders Franchise by analyzing team and player performance metrics. Created insightful visualizations such as bar plots, spider plots, color maps and suggested ways to enhance their performance}
+%          \resumeItemListEnd
+
+%            \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/JustFab---Google-Analytics-project}{JustFab - Web Analytics using Google Analytics, Tableau \faExternalLink}} $|$ \emph{Waterfall model, Conversion funnel }}{}
+%          \resumeItemListStart
+%            \resumeItem{Presented actionable recommendations with ways to increase revenue, conversion, AOV and visits by analyzing website traffic and customer shopping trends for a leading online fashion giant}
+%          \resumeItemListEnd
+%     \resumeProjectHeading                   {\textbf{\href{https://github.com/KGuruPrasad94/Superstore-Sales-Analysis-Power-BI}{SuperStore Sales Analysis Report using Power BI \faExternalLink}} $|$ \emph{Navigations, Buttons, DAX}}{}
+%         \resumeItemListStart
+%                \resumeItem{Created a PowerBI dashboard with buttons and navigation capabilities highlighting key KPI's, top products, market trends and customer characteristics and provided suggestions to increase revenue, AOV and overall sales }
+%         \resumeItemListEnd      
+
+%          \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Telecom-Churn-Analysis-using-SAS}{Telecom churn data analysis using SAS \faExternalLink}} $|$ \emph{Logistic regression}}{}
+%          \resumeItemListStart
+%            \resumeItem{Identified the top factors that affect the churn rate by analyzing chrun data from a telecom company using logistic regression model in SAS and evaluated the model with AIC, BIC values}
+%          \resumeItemListEnd
+
+%      \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Classification-of-Airline-Customer-Satisfaction-using-K-NN-SVM-Decision-Tree}{Predicting the Airline customer satisfaction using Python  \faExternalLink}} $|$ \emph{Scikit learn, keras, tensorflow}}{}
+%         \resumeItemListStart
+%            \resumeItem{Predicted the airline customer satisfaction using various supervised and unsupervised machine learning classification models such as Random forests, Decision Trees, SVM, KNN, logistic regression and Neural nets with {90\%} accuracy}
+%            \resumeItem{Used model evaluation and cross validation techniques to find the best hyper parameters for the model after feature engineering and applied bootstrapping and pasting algorithms}
+%          \resumeItemListEnd
+
+%      \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Predicting-the-chance-of-Offensive-Rebounds}{Predicting the chance of Offesive Rebounds  \faExternalLink}} $|$ \emph{Scikit learn, Random Forest, Grid Search, Re-sampling}}{}
+%          \resumeItemListStart
+%            \resumeItem{Predicted the chance estimate that the shot will be offensively rebounded used random forest classifier for each play using play-by-play data and player positions during each shot}
+%          \resumeItemListEnd
+
+      
+%            \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Spatial-Data-of-US-Wildfires-Impact-Analysis---SQL-and-NOSQL}{Database Design and Normalization – US Wildfires  \faExternalLink}} $|$ \emph{SQL, Data Modelling, ETL}}{}
+%          \resumeItemListStart
+%            \resumeItem{Applied data normalization techniques to an unstructured dataset with 1.8M + rows and created a data model using MYSQL}
+%            \resumeItem{Performed ETL operations to load the data into MYSQL engine; Wrote SQL queries to extract information from the database}
+%          \resumeItemListEnd
+
+%---------------------------------------- 
+
+%      \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Impact-of-Gun-laws-on-US-Crime---R-project}{Impact of guns and shall law on crime in US using R  \faExternalLink}} $|$ \emph{ggplot2, treemap, gplots, Panel data Regression}}{}
+%          \resumeItemListStart
+%            \resumeItem{Predicted the impact of gun carry laws on crime in US by running panel data regression models in R }
+%          \resumeItem{Plotted various graphs to analyze the change in crime trends and conducted statistical hypothesis tests to validate the results}
+%          \resumeItemListEnd
+
+%      \resumeProjectHeading
+%          {\textbf{\href{https://github.com/KGuruPrasad94/Market-Analysis-of-private-label-coffee-using-SAS-}{Market Analysis of private label coffee using SAS \faExternalLink}} $|$ \emph{Segmentation, Cluster Analysis, RFM}}{}
+%          \resumeItemListStart
+%            \resumeItem{Developed predictive models using SAS to determine the effect of display and promotion features on coffee sales and provided useful suggestions to increase their market share by discovering their brand and coffee preferences}
+%          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Texas at Dallas}{Dallas, TX}
+      {Master of Science in Business Analytics - Data Science Track}{August 2019 -- May 2021}
+    \resumeSubheading
+      {Anna University}{Chennai, India}
+      {Bachelor of Engineering in Mechanical Engineering }{August 2012 -- May 2016}
+  \resumeSubHeadingListEnd
+%
+
+%-----------PROGRAMMING SKILLS-----------
+%\section{Salesforce Achievements}
+% \begin{itemize}[leftmargin=0.0in, label={}]
+%\item{
+%   \resumeItemListStart
+%        \resumeItem{Achieved \textbf{Expeditioner Rank} in the Salesforce Trailhead platform by completing \textbf{51} badges and earning over \textbf{50000} points}
+%        \resumeItem{Completed \textbf{4 Superbadges }- (Business Administration Specialist, Lighting Experience Specialist, Process Automation Specialist and Security Specialist) by solving real world business case scenarios on the salesforce trailhead platform}
+%      \resumeItemListEnd}
+% \end{itemize}
+
+%-------------------------------------------
+%\section{Certifications}
+%\begin{itemize}[leftmargin=0.0in, label={}]
+%\item{
+%   \resumeItemListStart
+%        \resumeItem{Google Analytics}
+%        \resumeItem{A/B Testing - Google}
+%      \resumeItemListEnd}
+% \end{itemize}
+
+ 
+%\section{Volunteer Experience}
+%    \resumeSubHeadingListStart
+%      \resumeSubheading
+%      {Outreach - Cognizant Technology Solutions}{Chennai, TN, India}
+%      {Outreach Volunteer}{December 2016 -- June 2019}
+%      \resumeItemListStart
+%        \resumeItem{Organized various personality building workshops in rural schools to develop self confidence in underprivileged children }
+%        \resumeItem{Taught Mathematics and English to Grade 8 - Grade 10 students in neighborhood schools }
+%        \resumeItem{Helped create public awareness about global warming, deforestation as a guest speaker and organized a tree plantation drive; planted over 100 tree samplings with the help of fellow employees and school children}
+
+%      \resumeItemListEnd
+%\resumeSubHeadingListEnd
+%-----------PROGRAMMING SKILLS-----------
+ 
+\end{document}
+
